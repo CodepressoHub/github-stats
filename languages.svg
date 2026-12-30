@@ -134,40 +134,40 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #3178c6; 
-  width: 52.448%;
+  width: 52.265%;
 " class="progress-item"></span><span style="
   background-color: #00B4AB; 
-  width: 16.066%;
+  width: 16.010%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 10.231%;
+  width: 10.449%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 7.480%;
+  width: 7.453%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 6.549%;
+  width: 6.571%;
 " class="progress-item"></span><span style="
   background-color: #4F5D95; 
-  width: 3.753%;
+  width: 3.740%;
 " class="progress-item"></span><span style="
   background-color: #f7523f; 
-  width: 1.531%;
+  width: 1.526%;
 " class="progress-item"></span><span style="
   background-color: #ff5a03; 
-  width: 0.636%;
+  width: 0.685%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 0.472%;
+  width: 0.471%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
-  width: 0.187%;
+  width: 0.186%;
 " class="progress-item"></span><span style="
   background-color: #DA3434; 
   width: 0.145%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 0.098%;
+  width: 0.097%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
   width: 0.097%;
@@ -176,16 +176,16 @@ div.ellipsis {
   width: 0.090%;
 " class="progress-item"></span><span style="
   background-color: #336790; 
-  width: 0.064%;
+  width: 0.063%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.063%;
+  width: 0.062%;
 " class="progress-item"></span><span style="
   background-color: #F05138; 
   width: 0.036%;
 " class="progress-item"></span><span style="
   background-color: #384d54; 
-  width: 0.029%;
+  width: 0.028%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
   width: 0.011%;
@@ -218,7 +218,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TypeScript</span>
-  <span class="percent">52.45%</span>
+  <span class="percent">52.26%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -234,7 +234,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Dart</span>
-  <span class="percent">16.07%</span>
+  <span class="percent">16.01%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -250,7 +250,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">10.23%</span>
+  <span class="percent">10.45%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -266,7 +266,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">HTML</span>
-  <span class="percent">7.48%</span>
+  <span class="percent">7.45%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
@@ -282,7 +282,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">CSS</span>
-  <span class="percent">6.55%</span>
+  <span class="percent">6.57%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
@@ -298,7 +298,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">PHP</span>
-  <span class="percent">3.75%</span>
+  <span class="percent">3.74%</span>
 </li>
 <li style="animation-delay: 1050ms;">
   <svg 
@@ -330,7 +330,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Astro</span>
-  <span class="percent">0.64%</span>
+  <span class="percent">0.69%</span>
 </li>
 <li style="animation-delay: 1350ms;">
   <svg 
@@ -378,7 +378,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">CMake</span>
-  <span class="percent">0.15%</span>
+  <span class="percent">0.14%</span>
 </li>
 <li style="animation-delay: 1800ms;">
   <svg 
